@@ -1,5 +1,8 @@
 The purpose of the native app is to give users a convenient place to view and edit their information/passwords from their computers without the need for a network connection. The basic user interface flow of the application is as follows:
 
 * Login/Account Creation window - Allows users to login to their accounts or create new ones
-* Home screen - This window opens when the user login is verified and will show all the user's saved accounts as well as a drop-down menu in the          upper left hand corner to reach the other pages of the application.
-* Account screen - 
+* Home screen - This window opens when the user login is verified and will show all the user's saved accounts as well as a drop-down menu in the          upper left hand corner to navigate between all the other pages of the application excluding the login screen .
+* Account screen - This screen allows users to view or edit their account information, including their personal information and account password.
+* Password Generation screen - This screen allows users to generate a password based on selected criteria and copy it to their computers clipboard. Users have the option to create passwords with or without special characters, lowercase only passwords, uppercase only passwords, and passwords that include numbers. In addition to this users can select the number of characters in their generated passwords. Users will also have the option to save these settings for auto-generated passwords.
+* Settings screen - This screen will allow users to change the application settings, as well as access help documents about the application.
+* Nuclear Option screen - This screen allows users to access the nuclear button, which when pressed will delete all of the users passwords as well as account information, both on their device as well as our database. This button is a last option defense by the user to protect personal information from a potential security threat.
