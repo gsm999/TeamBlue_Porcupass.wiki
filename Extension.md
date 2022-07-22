@@ -6,4 +6,9 @@ The Porcupass extension is a Google Chrome extension that is downloadable and av
 * The user confirms the information is correct
 * The information gets added to the app's data base for the user to have on the app
 
-For this version, it simply takes manual input.  
+For this version, it simply takes manual input.
+
+The UI experience is as follows:
+
+* The user is greeted with a popup that asks to add the new information to the app
+* The user confirms their information and the popup closes  
