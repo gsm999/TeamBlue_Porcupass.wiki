@@ -11,4 +11,9 @@ For this version, it simply takes manual input.
 The UI experience is as follows:
 
 * The user is greeted with a popup that asks to add the new information to the app
-* The user confirms their information and the popup closes  
+* The user confirms their information and the popup closes
+
+Other functionality includes:
+
+* When the user enters a new log in page, Porcupass sends a message asking if they want to add it to the app
+* Porcupass sends a timed message reminding users to change old passwords
