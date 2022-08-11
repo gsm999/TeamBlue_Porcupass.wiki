@@ -1,0 +1,1 @@
+In Porcupass you can add information for different store accounts you may have and it will save that information in one easy to access spot.
