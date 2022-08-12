@@ -1,0 +1,1 @@
+Porcupass uses an algorithm that sends a get request to the HaveIBennPwnd API to search through their password database. If the user's password is found, we report back that their password may have been breached, and if not, we let our users know that it is still safe.
