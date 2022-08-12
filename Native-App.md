@@ -7,5 +7,4 @@ The purpose of the native app is to give users a convenient place to view and ed
 * Nuclear Option screen - This screen allows users to access the nuclear button, which when pressed will delete all of the users passwords as well as account information, both on their device as well as our database. This button is a last option defense by the user to protect personal information from a potential security threat. 
 * Error Window - This error window uses a function in the main screen class to display a custom error message to the user, before allowing them to return to their previous screen and edit their inputs. The message is generated with a dictionary of relevant error codes and corresponding custom error messages.
 
-
-* Packaging - The Native App is currently packaged into a standalone executable by pyinstaller. The application runs without python or any libraries installed on the local machine, but currently only runs on Windows operating systems
+The Native App is currently packaged into a standalone executable by pyinstaller. The application runs without python or any libraries installed on the local machine, but currently only runs on Windows operating systems
