@@ -5,5 +5,9 @@ Firebase is an app development platform provided by Google.
 
 ### Functions
 * Porcupass also uses firebase to host our encryption and decryption algorithms, so that they are not done locally.
+
+
+
+
 For full documentation of this service please refer to:
 https://firebase.google.com/docs
