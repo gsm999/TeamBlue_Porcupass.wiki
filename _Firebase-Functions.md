@@ -1,0 +1,1 @@
+To separate the UI from the database, all calls to the Firebase API through the pyrebase library were moved out of UIboot.py to [DB_Functions](https://github.com/gsm999/TeamBlue_Porcupass/blob/main/src/DB_Functions.py), and the relevant data is returned to the Widget classes after calling the functions.
