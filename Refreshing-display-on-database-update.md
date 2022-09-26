@@ -14,15 +14,11 @@ class startStream():
 
 The class is initiated by the main window and changes from the thread are passed to the HomeScreen object through a PyQt5 signal to ensure proper thread ownership of the generated UI objects:
 
-***
-
 ```
 class Comm(QObject):
     accsignal = pyqtSignal()
     settsignal = pyqtSignal()
 ```
-
-***
 
 ```
 def accstream_handler(self, message):
