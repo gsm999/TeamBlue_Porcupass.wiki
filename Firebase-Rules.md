@@ -1,0 +1,1 @@
+Read and write access to the Realtime DB is now restricted by Firebase read/write rules. Each user is restricted to only be allowed read/write access to branches that match the user ID component of the users current auth token. An admin account is used by the Firebase Functions to access information in user branches.
