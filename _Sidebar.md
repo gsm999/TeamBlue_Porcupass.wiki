@@ -4,6 +4,7 @@
     * [Firebase Functions](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Firebase-Functions)
     * [Display Refresh](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Refreshing-display-on-database-update)
     * [Accounts Display](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Accounts-Display)
+    * [Application Cleanup](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Application-Cleanup)
   * [Extension](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Extension)
   * [Google Cloud KMS](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Google-Cloud-KMS)
   * [Firebase](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Firebase)
