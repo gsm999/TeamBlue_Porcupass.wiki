@@ -1,0 +1,1 @@
+The accounts display uses a widget class to recreate a display containing all the information about an account when it is clicked. The password is decrypted and retrieved and run through both the HaveIBeenPwned and the BruteForceTime APIs to calculate password strength and security.
