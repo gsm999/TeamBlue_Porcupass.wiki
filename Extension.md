@@ -10,7 +10,9 @@ For this version, it simply takes manual input.
 
 The UI experience is as follows:
 
+* The user clicks the log in button, taking them to a new page that they can log in at and saves their information on their chrome account
 * The user is greeted with a popup sent using an injection script that asks to add the new information to the app
+* The user inputs the store name, their email, and their password
 * The user confirms their information and the popup closes
 
 Other functionality includes:
