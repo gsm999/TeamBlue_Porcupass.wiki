@@ -8,4 +8,4 @@
   * [Extension](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Extension)
   * [Google Cloud KMS](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Google-Cloud-KMS)
   * [Firebase](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Firebase)
-  
+    * [Firebase Rules](https://github.com/gsm999/TeamBlue_Porcupass/wiki/Firebase-Rules)  
