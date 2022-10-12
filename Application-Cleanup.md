@@ -1,0 +1,1 @@
+To avoid windows running after the main window is closed, the application intercepts close events on any window in the application, and signals the rest to close before resuming the close event on the triggered window.
