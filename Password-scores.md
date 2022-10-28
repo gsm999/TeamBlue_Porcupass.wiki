@@ -1,0 +1,1 @@
+Password scores are built based on the different types of characters present in the password as well as the length, with a maximum score of 5. A color gradient from red to green with 5 steps is generated and used to visualize the score on the account info display.
